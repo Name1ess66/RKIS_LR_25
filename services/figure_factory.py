@@ -3,7 +3,7 @@ from domain.rectangle import Rectangle
 from domain.triangle import Triangle
 from domain.square import Square
 
-
+ 
 class FigureFactory:
     """Создаёт фигуру по типу и набору параметров."""
 
