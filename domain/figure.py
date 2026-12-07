@@ -17,13 +17,13 @@ class Figure(ABC):
         raise NotImplementedError
 
     @abstractmethod
+    def to_dict(self) -> dict:
+        """Сериализация в JSON."""
+        raise NotImplementedError
+    
+    @abstractmethod
     def params_info(self) -> str:
         """Строка с параметрами фигуры."""
-        raise NotImplementedError
-
-    @abstractmethod
-    def to_dict(self) -> dict:
-        """Сериализация в словарь для сохранения в файл."""
         raise NotImplementedError
 
     def info(self) -> str:
