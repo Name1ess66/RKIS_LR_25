@@ -1,6 +1,6 @@
 from domain.figure import Figure
 
-
+ 
 class Rectangle(Figure):
     type_name = "rectangle"
 

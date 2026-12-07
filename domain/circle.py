@@ -7,7 +7,7 @@ class Circle(Figure):
 
     def __init__(self, radius):
         r = float(radius)
-        if r <= 0:
+        if r <= 0: 
             raise ValueError("Радиус должен быть больше 0")
         self.radius = r
 
