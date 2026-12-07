@@ -1,5 +1,5 @@
 """Отрисовка фигур на Canvas (слой представления)."""
-
+ 
 import math
 
 SHAPE_FILL = "#dbeafe"
