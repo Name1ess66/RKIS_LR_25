@@ -1,5 +1,5 @@
 from abc import ABC, abstractmethod
-
+ 
 
 class Figure(ABC):
     """Базовый класс для всех геометрических фигур."""
