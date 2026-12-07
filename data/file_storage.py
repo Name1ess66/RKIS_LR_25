@@ -6,7 +6,7 @@ from domain.rectangle import Rectangle
 from domain.triangle import Triangle
 from domain.square import Square
 
-
+ 
 # соответствие типа фигуры классу (для загрузки из файла)
 TYPE_MAP = {
     "circle": Circle,
