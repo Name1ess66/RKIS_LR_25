@@ -1,6 +1,6 @@
 class FigureManager:
     """Связывает хранилище в памяти с JSON-файлом и сохраняет изменения."""
-
+ 
     def __init__(self, repository, storage):
         self.repository = repository
         self.storage = storage
